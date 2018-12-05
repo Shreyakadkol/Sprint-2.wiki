@@ -8,7 +8,7 @@
                                               
                                               Fig.2
                                              
-This is the base of our sprint 2 and similar to the base of sprint1 but the dimensions are different. 
+This is the base (made of wood)of our sprint 2 and similar to the base of sprint1 but the dimensions are different. 
 
 ![capture 22](https://user-images.githubusercontent.com/42474618/49517057-336da380-f8c1-11e8-85c5-6cc43a995521.PNG)
 
@@ -18,7 +18,7 @@ This is the base of our sprint 2 and similar to the base of sprint1 but the dime
 
                                               Fig.4
 
-These two are the parts of the sprints which will help to hold the rod and the hollow tube.
+These two are the parts of the sprints which will help to hold the rod and the hollow tube (made up of acrylic sheets)
 
 ## Building phase
 
