@@ -29,7 +29,7 @@ This is the final model of our sprint 2 which we had bulit.
 
 ## Testing phase
 
-At the end of sprint we were expecting our motors to operate perfectly when we would connect it to arduino uno and program it.
+At the end of sprint we were expecting our motors to operate perfectly when we would connect it to arduino uno, L2988 drivers and program it.
 
 ## Result
 
